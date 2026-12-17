@@ -1,0 +1,13 @@
+model,train_size,val_pr_auc,test_pr_auc,test_roc_auc,test_prevalence,threshold,precision,recall,f1,notes,pr_auc_ci,roc_auc_ci
+xgb_metrics+code_with_fix,75760,0.826,0.609,0.883,0.127,0.696,0.444,0.723,0.55,,"(np.float64(0.583), np.float64(0.636))","(np.float64(0.873), np.float64(0.891))"
+xgb_metrics_with_fix,75760,0.816,0.608,0.877,0.127,0.671,0.436,0.721,0.543,,"(np.float64(0.583), np.float64(0.634))","(np.float64(0.867), np.float64(0.886))"
+rf_metrics_with_fix,75760,0.807,0.594,0.874,0.127,0.663,0.433,0.714,0.539,,"(np.float64(0.569), np.float64(0.622))","(np.float64(0.864), np.float64(0.884))"
+logreg_metrics_3000,3000,0.764,0.55,0.86,0.127,0.646,0.368,0.745,0.493,,"(np.float64(0.523), np.float64(0.579))","(np.float64(0.849), np.float64(0.871))"
+logreg_metrics_with_fix,75760,0.763,0.546,0.859,0.127,0.669,0.383,0.72,0.5,,"(np.float64(0.518), np.float64(0.575))","(np.float64(0.847), np.float64(0.87))"
+codebert_last2_3000,3000,0.739,0.51,0.855,0.127,0.588,0.347,0.742,0.473,,"(np.float64(0.481), np.float64(0.539))","(np.float64(0.845), np.float64(0.865))"
+xgb_metrics_no_fix,75760,0.7,0.452,0.845,0.127,0.593,0.32,0.776,0.453,,"(np.float64(0.426), np.float64(0.484))","(np.float64(0.835), np.float64(0.855))"
+xgb_metrics+code_no_fix,75760,0.705,0.442,0.855,0.127,0.638,0.342,0.76,0.472,,"(np.float64(0.414), np.float64(0.471))","(np.float64(0.845), np.float64(0.864))"
+rf_metrics_no_fix,75760,0.687,0.432,0.845,0.127,0.612,0.334,0.756,0.464,,"(np.float64(0.407), np.float64(0.464))","(np.float64(0.833), np.float64(0.855))"
+logreg_metrics_no_fix,75760,0.649,0.41,0.832,0.127,0.623,0.311,0.764,0.442,,"(np.float64(0.385), np.float64(0.442))","(np.float64(0.819), np.float64(0.842))"
+codebert_full_ft_3000,3000,0.689,0.404,0.835,0.127,0.669,0.299,0.805,0.436,,"(np.float64(0.378), np.float64(0.434))","(np.float64(0.825), np.float64(0.846))"
+xgb_code_only,75760,0.523,0.282,0.756,0.127,0.502,0.226,0.791,0.351,,"(np.float64(0.262), np.float64(0.305))","(np.float64(0.743), np.float64(0.769))"

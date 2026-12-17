@@ -1,0 +1,16 @@
+train_size,model,test_pr_auc
+1000,XGBoost: metrics,0.47480473200480167
+1000,XGBoost: code (frozen),0.23635941641692762
+1000,XGBoost: metrics + code (frozen),0.4946899483412557
+3000,XGBoost: metrics,0.5661457127270418
+3000,XGBoost: code (frozen),0.25094796866741237
+3000,XGBoost: metrics + code (frozen),0.5674174393038127
+10000,XGBoost: metrics,0.5921889633155775
+10000,XGBoost: code (frozen),0.27092585135670205
+10000,XGBoost: metrics + code (frozen),0.5992882147082262
+30000,XGBoost: metrics,0.6052991802943537
+30000,XGBoost: code (frozen),0.26677213968277885
+30000,XGBoost: metrics + code (frozen),0.6123832089348858
+75760,XGBoost: metrics,0.6077119637363763
+75760,XGBoost: code (frozen),0.2817703486500247
+75760,XGBoost: metrics + code (frozen),0.6089250020118688
